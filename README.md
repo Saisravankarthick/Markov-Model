@@ -22,3 +22,5 @@ Also: **[window and threshold test](report/SENSITIVITY.md)** · **[VXUS: your re
 
 Framework: Roan ([@RohOnChain](https://x.com/RohOnChain)). Skill: Lewis Jackson.
 Backtests are historical, not forward-looking, and exclude trading costs.
+
+This Markov-model has been adapted from Roan and Lewis Jackson thusly. 

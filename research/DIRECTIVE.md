@@ -14,3 +14,8 @@
   - Leave out modern editors' introductions and notes.
 - **Source texts:** downloaded from an official Project Gutenberg mirror, never by a script hitting the main site.
 - **Order of work:** build the basic and most necessary systems first, then redo or rebuild specific parts of the interface.
+
+## Standards and reminders
+
+- **Licences:** no third-party model, dataset, library or reference-style collection enters the production stack without a documented licence, provenance assessment and redistribution assessment. See `LICENCE-REGISTER.md`.
+- **Reminder for when the formal interface build begins** (as opposed to small add-ons): decide on accounts and sharing, and on the "Shared with me" view. Until then, show "Imported".

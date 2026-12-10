@@ -363,6 +363,8 @@ Models are only as good as their examples, so the first build is a **test set**,
 | **6** | Link inspector and local plagiarism check | Statistics | Mostly |
 | Alongside | The author engines (Twain is training); Reading comfort, templates and the history view | — | — |
 
+**Status, 10 Dec 2026:** phase 1 is built in the app (`src/agent451/`, the Source Desk, the References tab), together with the rule-based half of phase 2 (DOI, ISBN and URL validators, the in-text citation detector, the reference parser) and the core of phase 4 (opt-in Crossref and OpenAlex checks, Fellegi–Sunter matching, the decision thresholds above). Still open: **calibration** (the confidence numbers are reasoned starting values; they need a few hundred labelled real citations, which the Source Desk's yes/no answers can supply), GROBID/AnyStyle benchmarking, and phases 3, 5 and 6. It is committed but **not deployed**: deploying waits for your go-ahead.
+
 After that comes the study you queued: Scrivener, Ulysses, Obsidian, Zotero, Overleaf, Linear, Affinity Publisher and Figma. It covers their AI and retrieval features, interface organisation, Markdown handling, user complaints, and comfort and time-saving.
 
 ## 15. Questions for you

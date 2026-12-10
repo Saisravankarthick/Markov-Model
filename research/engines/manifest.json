@@ -1,0 +1,419 @@
+{
+ "shakespeare": [
+  {
+   "gutenberg_id": 100,
+   "title": "The Complete Works of William Shakespeare",
+   "words": 951346
+  }
+ ],
+ "twain": [
+  {
+   "gutenberg_id": 102,
+   "title": "The Tragedy of Pudd'nhead Wilson",
+   "words": 52771
+  },
+  {
+   "gutenberg_id": 1044,
+   "title": "Extract from Captain Stormfield's Visit to Heaven",
+   "words": 14873
+  },
+  {
+   "gutenberg_id": 1086,
+   "title": "A Horse's Tale",
+   "words": 17143
+  },
+  {
+   "gutenberg_id": 119,
+   "title": "A Tramp Abroad",
+   "words": 152851
+  },
+  {
+   "gutenberg_id": 1837,
+   "title": "The Prince and the Pauper",
+   "words": 68756
+  },
+  {
+   "gutenberg_id": 1892,
+   "title": "Extracts from Adam's Diary, translated from the original ms.",
+   "words": 4302
+  },
+  {
+   "gutenberg_id": 19987,
+   "title": "Chapters from My Autobiography",
+   "words": 108595
+  },
+  {
+   "gutenberg_id": 2431,
+   "title": "Is Shakespeare Dead? From My Autobiography",
+   "words": 20803
+  },
+  {
+   "gutenberg_id": 245,
+   "title": "Life on the Mississippi",
+   "words": 142554
+  },
+  {
+   "gutenberg_id": 2572,
+   "title": "On the Decay of the Art of Lying",
+   "words": 2188
+  },
+  {
+   "gutenberg_id": 2874,
+   "title": "Personal Recollections of Joan of Arc \u2014 Volume 1",
+   "words": 78947
+  },
+  {
+   "gutenberg_id": 2875,
+   "title": "Personal Recollections of Joan of Arc \u2014 Volume 2",
+   "words": 71190
+  },
+  {
+   "gutenberg_id": 2895,
+   "title": "Following the Equator: A Journey Around the World",
+   "words": 184202
+  },
+  {
+   "gutenberg_id": 3172,
+   "title": "Fenimore Cooper's Literary Offences",
+   "words": 4856
+  },
+  {
+   "gutenberg_id": 3174,
+   "title": "A Dog's Tale",
+   "words": 4306
+  },
+  {
+   "gutenberg_id": 3176,
+   "title": "The Innocents Abroad",
+   "words": 190423
+  },
+  {
+   "gutenberg_id": 3177,
+   "title": "Roughing It",
+   "words": 163560
+  },
+  {
+   "gutenberg_id": 3179,
+   "title": "The American Claimant",
+   "words": 63068
+  },
+  {
+   "gutenberg_id": 3180,
+   "title": "A Double Barrelled Detective Story",
+   "words": 19007
+  },
+  {
+   "gutenberg_id": 3181,
+   "title": "The Stolen White Elephant",
+   "words": 6668
+  },
+  {
+   "gutenberg_id": 3187,
+   "title": "Christian Science",
+   "words": 58941
+  },
+  {
+   "gutenberg_id": 3189,
+   "title": "Sketches New and Old",
+   "words": 96786
+  },
+  {
+   "gutenberg_id": 3250,
+   "title": "How to Tell a Story, and Other Essays",
+   "words": 7191
+  },
+  {
+   "gutenberg_id": 3251,
+   "title": "The Man That Corrupted Hadleyburg, and Other Stories",
+   "words": 120216
+  },
+  {
+   "gutenberg_id": 61522,
+   "title": "The \u00a31,000,000 bank-note, and other new stories",
+   "words": 64404
+  },
+  {
+   "gutenberg_id": 62636,
+   "title": "To the Person Sitting in Darkness",
+   "words": 4604
+  },
+  {
+   "gutenberg_id": 62739,
+   "title": "King Leopold's Soliloquy: A Defense of His Congo Rule",
+   "words": 12735
+  },
+  {
+   "gutenberg_id": 74,
+   "title": "The Adventures of Tom Sawyer, Complete",
+   "words": 70016
+  },
+  {
+   "gutenberg_id": 76,
+   "title": "Adventures of Huckleberry Finn",
+   "words": 110444
+  },
+  {
+   "gutenberg_id": 8525,
+   "title": "Eve's Diary, Complete",
+   "words": 6762
+  },
+  {
+   "gutenberg_id": 86,
+   "title": "A Connecticut Yankee in King Arthur's Court",
+   "words": 117378
+  },
+  {
+   "gutenberg_id": 91,
+   "title": "Tom Sawyer Abroad",
+   "words": 33596
+  },
+  {
+   "gutenberg_id": 93,
+   "title": "Tom Sawyer, Detective",
+   "words": 22986
+  }
+ ],
+ "poe": [
+  {
+   "gutenberg_id": 2147,
+   "title": "The Works of Edgar Allan Poe \u2014 Volume 1",
+   "words": 81776
+  },
+  {
+   "gutenberg_id": 2148,
+   "title": "The Works of Edgar Allan Poe \u2014 Volume 2",
+   "words": 94849
+  },
+  {
+   "gutenberg_id": 2149,
+   "title": "The Works of Edgar Allan Poe \u2014 Volume 3",
+   "words": 99440
+  },
+  {
+   "gutenberg_id": 2150,
+   "title": "The Works of Edgar Allan Poe \u2014 Volume 4",
+   "words": 85873
+  },
+  {
+   "gutenberg_id": 2151,
+   "title": "The Works of Edgar Allan Poe \u2014 Volume 5",
+   "words": 66786
+  },
+  {
+   "gutenberg_id": 32037,
+   "title": "Eureka: A Prose Poem",
+   "words": 42387
+  },
+  {
+   "gutenberg_id": 51060,
+   "title": "The Narrative of Arthur Gordon Pym of Nantucket Comprising the details of a mutiny and atrocious butchery on board the American brig Grampus, on her way to the South Seas, in the month of June, 1827.",
+   "words": 67505
+  }
+ ],
+ "wilde": [
+  {
+   "gutenberg_id": 1017,
+   "title": "The Soul of Man under Socialism",
+   "words": 14360
+  },
+  {
+   "gutenberg_id": 1057,
+   "title": "Poems, with The Ballad of Reading Gaol",
+   "words": 36654
+  },
+  {
+   "gutenberg_id": 174,
+   "title": "The Picture of Dorian Gray",
+   "words": 78887
+  },
+  {
+   "gutenberg_id": 26494,
+   "title": "Vera; Or, The Nihilists",
+   "words": 19454
+  },
+  {
+   "gutenberg_id": 301,
+   "title": "The Ballad of Reading Gaol",
+   "words": 4132
+  },
+  {
+   "gutenberg_id": 42104,
+   "title": "Children in Prison and Other Cruelties of Prison Life",
+   "words": 4096
+  },
+  {
+   "gutenberg_id": 773,
+   "title": "Lord Arthur Savile's Crime; The Portrait of Mr. W.H., and Other Stories",
+   "words": 39233
+  },
+  {
+   "gutenberg_id": 790,
+   "title": "Lady Windermere's Fan",
+   "words": 19266
+  },
+  {
+   "gutenberg_id": 844,
+   "title": "The Importance of Being Earnest: A Trivial Comedy for Serious People",
+   "words": 20605
+  },
+  {
+   "gutenberg_id": 854,
+   "title": "A Woman of No Importance",
+   "words": 21955
+  },
+  {
+   "gutenberg_id": 873,
+   "title": "A House of Pomegranates",
+   "words": 32897
+  },
+  {
+   "gutenberg_id": 875,
+   "title": "The Duchess of Padua",
+   "words": 21369
+  },
+  {
+   "gutenberg_id": 885,
+   "title": "An ideal husband",
+   "words": 30595
+  },
+  {
+   "gutenberg_id": 887,
+   "title": "Intentions",
+   "words": 58335
+  },
+  {
+   "gutenberg_id": 902,
+   "title": "The Happy Prince, and Other Tales",
+   "words": 16166
+  }
+ ],
+ "dickens": [
+  {
+   "gutenberg_id": 1023,
+   "title": "Bleak House",
+   "words": 352928
+  },
+  {
+   "gutenberg_id": 1400,
+   "title": "Great Expectations",
+   "words": 184151
+  },
+  {
+   "gutenberg_id": 46,
+   "title": "A Christmas Carol in Prose; Being a Ghost Story of Christmas",
+   "words": 28500
+  },
+  {
+   "gutenberg_id": 580,
+   "title": "The Pickwick Papers",
+   "words": 296404
+  },
+  {
+   "gutenberg_id": 650,
+   "title": "Pictures from Italy",
+   "words": 72116
+  },
+  {
+   "gutenberg_id": 653,
+   "title": "The Chimes A Goblin Story of Some Bells That Rang an Old Year out and a New Year In",
+   "words": 30501
+  },
+  {
+   "gutenberg_id": 675,
+   "title": "American Notes",
+   "words": 102630
+  },
+  {
+   "gutenberg_id": 730,
+   "title": "Oliver Twist",
+   "words": 156336
+  },
+  {
+   "gutenberg_id": 766,
+   "title": "David Copperfield",
+   "words": 353798
+  },
+  {
+   "gutenberg_id": 786,
+   "title": "Hard Times",
+   "words": 102645
+  },
+  {
+   "gutenberg_id": 882,
+   "title": "Sketches by Boz, Illustrative of Every-Day Life and Every-Day People",
+   "words": 247529
+  },
+  {
+   "gutenberg_id": 914,
+   "title": "The Uncommercial Traveller",
+   "words": 141896
+  },
+  {
+   "gutenberg_id": 98,
+   "title": "A Tale of Two Cities",
+   "words": 135434
+  }
+ ],
+ "tagore": [
+  {
+   "gutenberg_id": 23136,
+   "title": "Creative Unity",
+   "words": 36875
+  },
+  {
+   "gutenberg_id": 2502,
+   "title": "Chitra, a Play in One Act",
+   "words": 6206
+  },
+  {
+   "gutenberg_id": 33131,
+   "title": "The Spirit of Japan",
+   "words": 6846
+  },
+  {
+   "gutenberg_id": 40766,
+   "title": "Nationalism",
+   "words": 26415
+  },
+  {
+   "gutenberg_id": 6520,
+   "title": "The Crescent Moon",
+   "words": 8396
+  },
+  {
+   "gutenberg_id": 6522,
+   "title": "Fruit-Gathering",
+   "words": 10314
+  },
+  {
+   "gutenberg_id": 6524,
+   "title": "Stray Birds",
+   "words": 5901
+  },
+  {
+   "gutenberg_id": 6686,
+   "title": "The gardener",
+   "words": 13900
+  },
+  {
+   "gutenberg_id": 6842,
+   "title": "Sadhana : the realisation of life",
+   "words": 26730
+  },
+  {
+   "gutenberg_id": 7164,
+   "title": "Gitanjali",
+   "words": 12047
+  },
+  {
+   "gutenberg_id": 77892,
+   "title": "Red oleanders",
+   "words": 16010
+  },
+  {
+   "gutenberg_id": 7971,
+   "title": "The fugitive",
+   "words": 19325
+  }
+ ]
+}
